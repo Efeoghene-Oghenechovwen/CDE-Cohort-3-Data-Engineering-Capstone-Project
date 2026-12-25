@@ -1,9 +1,15 @@
+import os
 import boto3
+
+from dotenv import load_dotenv
 from botocore.exceptions import ClientError
 
-AWS_PROFILE = "capstone-dev"
-AWS_REGION = "eu-central-1"
-S3_BUCKET = "developer-bucket-391742238728"
+# Load environment variables
+load_dotenv()
+
+AWS_PROFILE = os.getenv("AWS_PROFILE")
+AWS_REGION = os.getenv("AWS_REGION")
+S3_BUCKET = os.getenv("S3_BUCKET_NAME")
 
 
 def get_s3_client():
