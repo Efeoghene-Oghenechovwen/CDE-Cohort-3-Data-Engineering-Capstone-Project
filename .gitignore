@@ -41,3 +41,7 @@ Thumbs.db
 
 # Local data files
 data/
+google_credentials/
+
+# Google sheets ID credentials
+google_sheets_config.py
